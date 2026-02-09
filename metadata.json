@@ -1,0 +1,7 @@
+{
+  "name": "Nexpet",
+  "description": "Sistema de gestão industrial para produção de garrafas PET, focado em produtividade, qualidade e controle de estoque.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
